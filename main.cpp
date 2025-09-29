@@ -1,9 +1,8 @@
-#include <stdio.h>
 #include <iostream>
 
 int main() {
 
-	char str[] = "ソ";
+	char str[] = "モジバケル";
 
 	printf("%s", str);
 
